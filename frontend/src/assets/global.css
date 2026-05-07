@@ -1,0 +1,60 @@
+/* ===== PAGE ===== */
+.page {
+  padding: 40px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+/* ===== CARD ===== */
+.table-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ===== HEADER ===== */
+.header h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #111827;
+}
+
+/* ===== TABLE ===== */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* HEADER */
+.admin-table thead {
+  background: #f3f4f6;
+}
+
+.admin-table th {
+  padding: 12px;
+  font-weight: 600;
+  color: #374151;
+  text-align: center;
+}
+
+/* BODY */
+.admin-table td {
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+/* HOVER */
+.admin-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+}
